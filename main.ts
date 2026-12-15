@@ -1,4 +1,5 @@
 import * as fs from 'node:fs';
+// Every leaf keeps the address of the path that led to it, so rows stay comparable.
 
 const inDir = process.env.MAKEFUN_INPUT_DIR || '/input';
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || '/output';
